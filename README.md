@@ -1,23 +1,25 @@
 # Open Making and Building Standard (OMBS)
 
-An open framework for recognizing evidence of learner agency through making.
+A research-grounded open standard for recognizing evidence of learner agency through making.
 
 **Status:** v0.4.0 draft for community review, not a validated assessment or certification.
 **Current core draft:** [v0.4.0/STANDARD.md](v0.4.0/STANDARD.md)
 **License:** [CC BY-SA 4.0](LICENSE.md)
 
-## What the core contains
+## What changed in v0.4.0
 
 - Five maker practices: Define, Investigate, Make, Iterate, Share.
 - Eight shifts across a body of work, without universal levels or grade bands.
 - Reports connecting claim, evidence, context and interpretation.
 - Language for authorship, support, human confirmation and optional review.
 
+**Replaced in the core:** The v0.3.0 practice-code structure, grade-band progressions and conformance levels. They remain available in v0.3.0 for legacy use.
+
 OMBS is not a curriculum, rubric or assessment. The Design Guide is in preparation;
 the Tool Guide is planned. **No v0.4.0 machine-readable schema ships here.**
 Do not relabel the v0.3.0 codes, JSON or crosswalks as v0.4.0.
 
-## Earlier material
+## What still works
 
 The [site](https://sunnypatneedi.github.io/ombs/) and its demo are frozen at v0.3.0.
 The [v0.3.0 directory](v0.3.0/) remains here to support those legacy tools;
@@ -40,10 +42,11 @@ those design questions, create a release tag or change governance rules.
 
 ## Versioning
 
-Semantic versioning. **Breaking changes** (rename/remove codes, change ID format) require a major version bump and a one-version deprecation window. **Additive changes** (new dimensions, new evidence descriptors) bump the minor version. **Editorial changes** (clarifications, typos, crosswalks) bump the patch version.
+**Before 1.0:** Drafts may make incompatible changes in a minor version. The bump from v0.3.0 to v0.4.0 is sufficient for this transition.
 
-## Citation
+**From 1.0 onward:** Breaking changes (such as renaming or removing codes or changing ID formats) require a major version bump and a one-version deprecation window. Backward-compatible additions bump the minor version; editorial fixes bump the patch version.
 
-> Open Making and Building Standard (OMBS), v0.4.0, draft for community review. 2026. CC BY-SA 4.0.
+## Which version to cite
 
-Cite the exact commit when referring to an evolving draft.
+- **Core standard:** Cite [OMBS v0.4.0, community-review draft (2026)](https://github.com/sunnypatneedi/ombs/blob/e99956fd01da1db09b884a4dada5d63563fe08b7/v0.4.0/STANDARD.md) at the exact commit you read. The link pins the copy merged in PR #17.
+- **Legacy tooling, codes, JSON or crosswalks:** Cite the [v0.3.0 tag](https://github.com/sunnypatneedi/ombs/tree/v0.3.0).
