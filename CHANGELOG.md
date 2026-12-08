@@ -4,6 +4,24 @@ All notable changes to OMBS are documented here. Format follows [Keep a Changelo
 
 ## [Unreleased]
 
+### v0.4.0 repository transition (proposed)
+
+- Point repository guidance to the prose-only core draft merged in PR #17 on
+  2026-11-11. That merge added only `v0.4.0/STANDARD.md`.
+- Label legacy viewers as frozen at v0.3.0 and retain their data unchanged.
+- Mark the earlier, incompatible Proposal 0001 as historical, not the current core.
+- Replace the default legacy parity invocation with explicit transition checks.
+- No release tag, governance adoption, schema, or substantive core changes in this patch.
+
+## [0.4.0] — core draft merged 2026-11-11
+
+- **Changed:** Five maker practices, eight shifts over time, a four-part report (claim, evidence, context and interpretation), and guidance on authorship and support.
+- **Replaced:** The v0.3.0 practice-code structure, grade-band progressions and conformance levels are not part of the new core.
+- **Still works:** Legacy viewers, codes, JSON and crosswalks stay on v0.3.0. The v0.4.0 draft ships no new machine-readable schema. Design Guide: in preparation. Tool Guide: planned.
+- **Cite:** Use the [exact v0.4.0 draft commit](https://github.com/sunnypatneedi/ombs/blob/e99956fd01da1db09b884a4dada5d63563fe08b7/v0.4.0/STANDARD.md) for the core and the [v0.3.0 tag](https://github.com/sunnypatneedi/ombs/tree/v0.3.0) for legacy tooling. This is a pre-1.0 minor bump, not a v0.4.0 release tag.
+
+## Historical proposal record (superseded as the v0.4.0 direction)
+
 > **Unreleased proposal only.** *Proposal 0001* below targets **0.4.0** and is not adopted. The **0.3.0** adoption record appears in its own version section below.
 
 - Reconciled the changelog with the v0.3.0 adoption record from `main`, preserving Proposal 0001 as unadopted and leaving both versions' standard files unchanged.
