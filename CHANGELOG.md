@@ -15,10 +15,10 @@ All notable changes to OMBS are documented here. Format follows [Keep a Changelo
 
 ## [0.4.0] — core draft merged 2026-11-11
 
-The current core draft replaces the earlier structure with five maker practices,
-eight shifts without levels or grade bands, a four-part report and authorship/support
-language. No machine-readable layer ships with it. The standard remains a draft for
-community review. Design Guide: in preparation. Tool Guide: planned.
+- **Changed:** Five maker practices, eight shifts over time, a four-part report (claim, evidence, context and interpretation), and guidance on authorship and support.
+- **Replaced:** The v0.3.0 practice-code structure, grade-band progressions and conformance levels are not part of the new core.
+- **Still works:** Legacy viewers, codes, JSON and crosswalks stay on v0.3.0. The v0.4.0 draft ships no new machine-readable schema. Design Guide: in preparation. Tool Guide: planned.
+- **Cite:** Use the [exact v0.4.0 draft commit](https://github.com/sunnypatneedi/ombs/blob/e99956fd01da1db09b884a4dada5d63563fe08b7/v0.4.0/STANDARD.md) for the core and the [v0.3.0 tag](https://github.com/sunnypatneedi/ombs/tree/v0.3.0) for legacy tooling. This is a pre-1.0 minor bump, not a v0.4.0 release tag.
 
 ## Historical proposal record (superseded as the v0.4.0 direction)
 
